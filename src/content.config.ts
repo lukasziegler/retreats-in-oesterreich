@@ -60,6 +60,15 @@ const retreats = defineCollection({
       .optional(),
     /** Overrides the default slider title from settings.ts. */
     testimonials_title: z.string().optional(),
+    /**
+     * Lowest total price per person in EUR, for the JSON-LD `offers`
+     * (Google expects the lowest available price). Not rendered on the page.
+     */
+    price: z.number().positive().optional(),
+    /**
+     * Facilitators for the JSON-LD `performer`; defaults to the author.
+     */
+    performers: z.array(z.string()).default([]),
   }),
 });
 

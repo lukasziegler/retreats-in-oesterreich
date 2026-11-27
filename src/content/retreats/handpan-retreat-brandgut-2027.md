@@ -30,6 +30,7 @@ gallery:
   - "/images/retreats/brandgut/brandgut-schaukel.jpg"
   - "/images/retreats/brandgut/brandgut-mindfulness-cleansing-water.jpg"
 tags: [handpan, yoga, salzburg]
+price: 1014
 featured: true
 waitlist: soon
 booking:

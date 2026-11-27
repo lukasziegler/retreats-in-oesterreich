@@ -10,7 +10,7 @@ import RelatedPosts from "./RelatedPosts.astro";
 import Testimonials from "./Testimonials.astro";
 import { longDate } from "../utils/dates";
 import { mdInlineLinks } from "../utils/md";
-import { allRetreats, type Retreat } from "../utils/retreats";
+import { allRetreats, isUpcoming, type Retreat } from "../utils/retreats";
 import { author as siteAuthor } from "../data/settings";
 
 interface Props {
@@ -29,6 +29,10 @@ const {
   gallery,
   tags,
   external_url,
+  booking,
+  waitlist,
+  price,
+  performers,
 } = retreat.data;
 
 const { Content } = await render(retreat);
@@ -55,6 +59,32 @@ const shareTitle = encodeURIComponent(title);
 const shareUrl = encodeURIComponent(pageUrl.href);
 
 // Event schema for Google rich results
+const authorPerson = author && {
+  "@type": "Person",
+  name: author.data.name,
+  ...(author.data.website && { url: author.data.website }),
+};
+const performer =
+  performers.length > 0
+    ? performers.map((name) => ({ "@type": "Person", name }))
+    : authorPerson;
+// waitlist: true = fully booked, "soon" = booking not open yet
+const availability =
+  waitlist === true
+    ? "SoldOut"
+    : waitlist === "soon"
+      ? "PreOrder"
+      : "InStock";
+// Past retreats get no offer: nothing to book anymore.
+const offers = isUpcoming(retreat) && {
+  "@type": "Offer",
+  url: booking?.url ?? external_url ?? pageUrl.href,
+  availability: `https://schema.org/${availability}`,
+  ...(price !== undefined && { price, priceCurrency: "EUR" }),
+  ...(availability === "InStock" && {
+    validFrom: date.toISOString().slice(0, 10),
+  }),
+};
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Event",
@@ -73,13 +103,9 @@ const jsonLd = {
     name: "Österreich",
     address: { "@type": "PostalAddress", addressCountry: "AT" },
   },
-  ...(author && {
-    organizer: {
-      "@type": "Person",
-      name: author.data.name,
-      ...(author.data.website && { url: author.data.website }),
-    },
-  }),
+  ...(authorPerson && { organizer: authorPerson }),
+  ...(performer && { performer }),
+  ...(offers && { offers }),
 };
 ---
 

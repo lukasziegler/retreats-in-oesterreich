@@ -19,7 +19,7 @@ tags: [handpan, yoga, tirol]
 
 Träumst du auch davon? Mit deiner Handpan umgeben von Gleichgesinnten und beeindruckender Natur zu spielen? Tiefer einzutauchen in das Handpanspielen, gemeinsam mit anderen zu Jammen, dabei deine Komfortzone zu erweitern und all das kombiniert mit Bergluft & Sauna in den Tiroler Bergen?
 
-Genau das werden wir vom **29. April – 3. Mai 2026** wieder machen. Komm mit uns ins Navistal für **5 Tage Handpan, Yoga und Meditation** in der <a href="https://de.bluebirdmountainlodges.com/das-hubird-deine-retreat-location" target="_blank">Hubird Mountain Lodge</a>, wo wir bereits 2024 und 2025 Retreats veranstaltet haben.
+Genau das werden wir vom **29. April – 3. Mai 2026** wieder machen. Komm mit uns ins Navistal für **5 Tage Handpan, Yoga und Meditation** in der <a href="https://de.bluebirdmountainlodges.com/das-hubird-deine-retreat-location" target="_blank">Hubird Mountain Lodge</a>, wo wir bereits 2024 und 2025 zu Gast waren.
 
 **Ein Handpan-Retreat inmitten malerisch schöner Natur**
 
@@ -51,18 +51,13 @@ Falls du noch Anfänger:in bist, dann schau dir unser Retreat an:<br>
 - Deinen eigenen Flow im Spielen finden
 - Du lernst nach der bewährten <a href="https://www.maltemartenmethod.com/" target="_blank">Malte Marten Method</a>, es wird aber auch genügend Raum sein, um Tipps und Tricks für deine eigene Spielweise und Lieder zu bekommen
 
-**Was 2026 neu ist:**
-
-- Es gibt erstmals einen <i>vergünstigten Helferplatz</i>, da wir tagsüber Unterstützung in der Küche benötigen – du zahlst also weniger und hilfst dafür ein wenig mit.
-- Melde dich zusammen <i>mit einer weiteren Person an</i> und ihr erhaltet jeweils 50 € Rabatt.
-
 **Was dieses Event besonders macht:**
 
 - 5-Tage **Auszeit in den Bergen**, in einer idealen Retreat-Location in Tirol
-- **Kein eigenes Instrument** notwendig (kann gegen Aufpreis geliehen werden)
+- **Kein eigenes Instrument** notwendig – Leih-Handpans gibt es vor Ort
 - Du wirst wieder die Möglichkeit haben unterschiedliche **Handpans vor Ort auszuprobieren** (unterschiedliche Skalen + Handpanbauer)
 - Handpans von <a href="https://www.paterahandpan.com/" target="_blank">Patera</a> oder <a href="https://yataoshop.com/" target="_blank">Yatao</a> können auf Wunsch **gemietet werden**
-- Eine perfekt **aufeinander abgestimmtes Programm** mit Handpan-Unterricht, Yoga, Meditation und Wohlfühlatmosphäre im <a href="https://de.bluebirdmountainlodges.com/das-hubird-deine-retreat-location" target="_blank" rel="nofollow">Hubird</a> wartet auf dich
+- Ein perfekt **aufeinander abgestimmtes Programm** mit Handpan-Unterricht, Yoga, Meditation und Wohlfühlatmosphäre im <a href="https://de.bluebirdmountainlodges.com/das-hubird-deine-retreat-location" target="_blank" rel="nofollow">Hubird</a> wartet auf dich
 
 <div class="gallery-box">
   <div class="gallery">
@@ -126,7 +121,7 @@ Für die **Yogastunden** von Alex sind keine Yoga-Vorkenntnisse notwendig. Alex 
 
 ---
 
-### Unsere Unterkunft
+### Die Unterkunft
 
 <div class="gallery-box">
   <div class="gallery">
@@ -149,27 +144,6 @@ Für die **Yogastunden** von Alex sind keine Yoga-Vorkenntnisse notwendig. Alex 
 
 ---
 
-<!--
-
-<strong id="helping-hand"><span style="text-decoration: line-through">Helping Hand-Platz:</span></strong> (vergeben)<br>
-In 2026 gibt es erstmals ein vergünstigtes Ticket. Für die Mithilfe beim Abräumen und Abspülen erhältst du **150 Euro Rabatt** auf deine Buchung. Wir bitten dich zwei mal am Tag für je 30-45 Minuten in der Küche zu unterstützen.
-
-<strong id="bring-a-friend">"Bring a Friend" – und spart gemeinsam 💸</strong><br>
-Melde dich zusammen mit einer weiteren Person an und ihr erhaltet jeweils **50 € Rabatt**.
-
-
----
-
-**Im Preis inkludiert:**
-
-- 4 Übernachtungen mit Wohlfühlatmosphäre im <a href="https://de.bluebirdmountainlodges.com/das-hubird-deine-retreat-location" target="_blank">Hubird</a>
-- Halbpension mit Snacks, mit bester vegan/vegetarischer Küche von Laura/<a href="https://www.instagram.com/rechargingkitchen/" target="_blank" rel="noopener">Recharging Kitchen</a> (Brunch gegen 10 Uhr, kleine Snacks am Nachmittag und gemeinsames Abendessen um 18:00 Uhr)
-- Wasser, Tee und Kaffee inklusive; gekühlte Getränke aus dem Kühlschrank (z. B. Bier & Limo) gegen Aufpreis
-- Das gesamte Kursprogramm mit Handpan-Unterricht, Meditation & täglichem Yoga
-- 1x Sauna und 1x Hot Tub
-
--->
-
 ### Gönn dir eine Verschnaufpause, bevor der Sommer beginnt.
 
 ---
@@ -183,31 +157,6 @@ Dann schau dir auf Instagram die **Highlights der letzten Jahre** an! Im Mai 202
 <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTA1MzgzNDM0ODA5NzIy?story_media_id=3363642901962157768_38222413&igsh=MWR2cW1mb2VvNTFseg==" target="_blank" class="button button--primary subscribe-button js-highlights">Highlights vom Mai 2024 – Ashtanga Yoga & Stille</a>
 
 ---
-
-<!--
-
-### Organisatorisches
-
-- Unsere Unterkunft Hubird befindet sich im Navistal und ist auch **mit den Öffis gut zu erreichen**. Du erhältst eine kostenlose Gästekarte, mit der du ab Innsbruck Hbf gratis anreisen kannst. Auch zum Bilden von **Fahrgemeinschaften** unterstütze wir euch gerne.
-
-- **Zahlungsbedingungen:**
-  - bei Buchung 30% vom Gesamtpreis als Anzahlung
-  - binnen 60 Tagen (spätestens bis 6 Wochen vor Beginn) den Restbetrag<br><br>
-
-- **Stornobedingungen:** Eine kostenlose Stornierung ist bis 2 Monate vor Retreat-Beginn möglich (= 100 % Rückerstattung). Bei späterer Stornierung gilt folgende Regelung:
-  - 59 bis 28 Tage vor Beginn: **30 % Stornogebühr** vom Gesamtpreis
-  - 27 bis 14 Tage vor Beginn: **75 % Stornogebühr** vom Gesamtpreis
-  - ab 13 Tagen vor Beginn: **100 % Stornogebühr** vom Gesamtpreis<br><br>
-
-- **Ersatzteilnehmer**: Falls du selbst eine Ersatzperson findest, bekommst du den gesamten Betrag rückerstattet, egal zu welchem Zeitpunkt.
-
-- **Mindestteilnehmerzahl:** 7 Personen.  Sollten sich nicht genügend Teilnehmer für das Retreat finden, halten sich die Organisatoren die Möglichkeit vor, das Retreat  rechtzeitig (min. 6 Wochen vorher) abzusagen. In diesem Fall wird dir der Gesamtpreis in voller Höhe zurücküberwiesen.
-
-- **Teilnahmebedingungen:** mit deiner Buchung stimmst du den <a href="/agbs/">Teilnahmebedingungen</a> & Stornobedingungen (siehe oben) zu.
-
----
-
--->
 
 <a href="/tags/?tag=handpan" class="button button--primary subscribe-button js-sign-up">Termin verpasst? Hier findest du unsere neuen Termine</a>
 
@@ -295,7 +244,7 @@ Unsere Erfahrungen der letzten Jahre haben gezeigt, dass viele Teilnehmer:innen 
 
 **Q: Ich habe keine eigene Handpan.**
 
-Kein Problem! Für die 5 Tage kannst du dir eine Handpan über uns ausleihen. Wir haben eine Partnerschaft mit Patera & Yatao und können dir auf Wunsch eine D Kurd Handpan mitbringen. So kannst du die Tage voll genießen, ohne dir vorab ein eigenes Instrument anschaffen zu müssen. Wenn du Bedarf an einer Leih-Pan hast, erwähne dies bitte bei deiner Buchung.
+Kein Problem! Für die 5 Tage kannst du dir eine Handpan ausleihen. Wir haben eine Partnerschaft mit Patera & Yatao und können dir auf Wunsch eine D Kurd Handpan mitbringen. So kannst du die Tage voll genießen, ohne dir vorab ein eigenes Instrument anschaffen zu müssen. Wenn du Bedarf an einer Leih-Pan hast, gib Lukas einfach vorab Bescheid.
 
 **Q: Ich habe bereits eine Handpan, aber keine D-Kurd. Ist das ein Problem?**
 
@@ -315,7 +264,7 @@ Das morgendliche Yoga dient als bewusster, energetisierender Einstieg in den Tag
 
 ## Überlegst du noch?
 
-Melde dich gerne bei Lukas. Egal ob bei Fragen, falls du noch am abwägen bist oder falls du grundsätzlich Interesse hast, der Zeitpunkt oder das Paket aber noch nicht ganz passt. Wir haben eine Warteliste für zukünftige Events und schreiben dir gerne, wenn das nächste Event bevorsteht.
+Melde dich gerne bei Lukas. Egal ob bei Fragen, falls du noch am abwägen bist oder falls du grundsätzlich Interesse hast, der Zeitpunkt aber noch nicht ganz passt. Wir haben eine Warteliste für zukünftige Events und schreiben dir gerne, wenn das nächste Event bevorsteht.
 
 ---
 
@@ -326,10 +275,6 @@ Es ist eine Auszeit vom Alltag – getragen von Klängen, in Gemeinschaft und um
 Wir freuen uns auf die Tage mit dir!
 
 ## Komm mit 🏔️
-
-<!--
-<a href="https://forms.gle/rrVU9FYvw1Aszriv8" target="_blank" class="button button--primary subscribe-button js-sign-up">Zur Anmeldung</a>
--->
 
 <a href="/tags/?tag=handpan" class="button button--primary subscribe-button js-sign-up">Termin verpasst? Hier findest du unsere neuen Termine</a>
 

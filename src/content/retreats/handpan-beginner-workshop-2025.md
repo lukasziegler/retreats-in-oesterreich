@@ -24,7 +24,7 @@ Im Mai machen wir uns auf den Weg ins Navistal: **5 Tage Handpan, Yoga und Medit
 Was dieses Event besonders macht:
 
 - Lerne **Handpan zu spielen** – keine Vorkenntnisse notwendig
-- **Kein eigenes Instrument** notwendig (kann gegen Aufpreis geliehen werden)
+- **Kein eigenes Instrument** notwendig – Leih-Handpans gibt es vor Ort
 - Du lernst nach der bewährten <a href="https://www.maltemartenmethod.com/" target="_blank">Malte Marten Method</a>
 - Handpans von der Marke <a href="https://www.paterahandpan.com/" target="_blank">Patera</a> oder <a href="https://yataoshop.com/" target="_blank">Yatao</a> werden dir auf Wunsch zur Verfügung gestellt
 - 5-Tage **Auszeit in den Bergen**, in einer idealen Retreat-Location in Tirol
@@ -45,7 +45,7 @@ Was dieses Event besonders macht:
 
 Auf diesem Workshop wird auf Basis der **D-Kurd** unterrichtet. Bitte mit einer D-Kurd 440Hz kommen oder dir eine ausleihen.
 
-Falls du **keine eigene Handpan** in der D-Kurd Stimmung hast, kannst du dir für die Tage des Workshops deine Leih-Pan ausleihen, welche du anschließend vergünstigt zum Workshop-Preis erwerben kannst.
+Falls du **keine eigene Handpan** in der D-Kurd Stimmung hast, kannst du dir für die Tage des Workshops eine Leih-Pan ausleihen.
 
 Es sind **keine Vorkenntnisse** notwendig. Du wirst Schritt für Schritt an den Umgang und die Spielweise herangeführt. Dieser Workshop ist ideal für alle, die noch keine Erfahrung mit der Handpan haben oder erst vor wenigen Monaten damit angefangen haben. Wir werden die Grundlagen der Malte Marten Method behandeln und dir die Tools für freies Spielen beibringen.
 
@@ -86,7 +86,7 @@ _Sonntag (Abreise)_
 
 ---
 
-### Unsere Unterkunft
+### Die Unterkunft
 
 <div class="gallery-box">
   <div class="gallery">
@@ -110,53 +110,8 @@ _Sonntag (Abreise)_
 ---
 
 <!--
-### Preis
-
-- **885 Euro** für Verpflegung, Übernachtung, Kursinhalte und Raummiete (regulärer Preis von Phase 3)
-- Falls du noch keine eigene Handpan hast, zzgl. **125 Euro** für die Handpan-Miete (für die 5 Tage inkl. Versicherung)
-
-*Wissenswertes:*
-- Der Preis von 885 Euro besteht aus 475 Euro Fixkosten für Übernachtung, Essensverpflegung und Miete der Räumlichkeiten.
-- Wenn du dich dafür entscheidest, eine der Leih-Handpans zu kaufen, wird dir die Mietgebühr auf den Kaufpreis angerechnet.
-- Falls du arbeitslos / in Elternzeit bist, können wir dir eine 5% Ermäßigung auf den regulären Preis geben.
-- Aktuell ist noch 1 Platz im Mehrbettzimmer verfügbar (Stand 14.04.2025). -->
-
-<!--
 ### Gönn dir eine Verschnaufpause, bevor der Sommer beginnt.
 -->
-
-<!-- 
-> Bist du neugierig geworden? 
-
-Dann schau dir auf Instagram <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTA1MzgzNDM0ODA5NzIy?story_media_id=3363642901962157768_38222413&igsh=MWR2cW1mb2VvNTFseg==" target="_blank">die Highlights von 2024</a> an! Im Mai 2024 waren wir für das "Ashtanga Yoga & Stille Retreat" mit Magda und Lukas am selben Ort.
-
-<a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTA1MzgzNDM0ODA5NzIy?story_media_id=3363642901962157768_38222413&igsh=MWR2cW1mb2VvNTFseg==" target="_blank" class="button button--primary subscribe-button js-highlights">Highlights von 2024 – Ashtanga Yoga & Stille</a>
-
-<a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDUyMDc4NTIwMzQxMzM0?story_media_id=3622336467137992003_38222413&igsh=MWVwOWtkMWJ5MmVtaw==" target="_blank" class="button button--primary subscribe-button js-highlights">Highlights von 2025 – Handpan Beginner Days</a>
-
-
----
-
-### Organisatorisches
-
-- Unsere Unterkunft Hubird befindet sich im Navistal und ist auch **mit den Öffis gut zu erreichen**. Du erhältst eine kostenlose Gästekarte, mit der du ab Innsbruck Hbf gratis anreisen kannst. Auch zum Bilden von **Fahrgemeinschaften** unterstütze ich dich gerne und stelle gerne vorab den Kontakt unter euch her.
-
-- **Stornobedingungen:** Bei Storno vor dem 30. März 2025, erfolgt eine 100%ige Rückerstattung // ab 4 Wochen vor Beginn (ab April 2025), erfolgt keine Rückerstattung. Außer der Teilnehmer kümmert sich selbständig um eine Nachbesetzung, dann wird 100% rückerstattet.
-
-- **Mindestteilnehmerzahl:** 6 Personen.  Sollten sich nicht genügend Teilnehmer für das Retreat finden, halten sich die Organisatoren die Möglichkeit vor, das Retreat  rechtzeitig (min. 6 Wochen vorher) abzusagen. In diesem Fall wird dir der Gesamtpreis in voller Höhe zurücküberwiesen.
-
-
-
-> Zur Anmeldung oder für Fragen
-
-- schreibe Lukas <a href="https://wa.me/qr/OHNIKZZWK43VC1" target="_blank">via WhatsApp</a> 
-- oder per Email (<a href="mailto:anmeldung@lukasziegler.com?subject=Anmeldung%20Navis%202025" target="_blank">anmeldung@lukasziegler.com</a>)
-
-<a href="/tags/?tag=handpan" class="button button--primary subscribe-button js-sign-up">Termin verpasst? Hier unsere neuen Termine 🧘</a>
-
--->
-
-<!-- <a href="mailto:anmeldung@lukasziegler.com?subject=Anmeldung%20Navis%202025" target="_blank" class="button button--primary subscribe-button js-sign-up">Zur Anmeldung</a>-->
 
 ### Wer dich begleitet
 
@@ -211,64 +166,6 @@ Erfahre mehr über Alex auf
 </div>
 
 ---
-
-<!-- 
-
-### FAQs
-
-> Noch Fragen? 
-
-Falls du noch zögerst und dich fragst...
-
-**Q: Ich habe keine Vorerfahrung**
-
-A: Kein Problem! Dieser Kurs ist speziell für Anfänger ohne Vorerfahrung konzipiert. Wir starten bei den Grundlagen, sodass du Schritt für Schritt und in deinem eigenen Tempo lernen kannst. Alles, was du mitbringen musst, ist Neugier und Freude am Ausprobieren. Nach diesen 5 Tagen wirst du wissen, ob Handpan etwas für dich ist und ob du dir eine eigene Handpan kaufen möchtest. Nach diesen Beginner Days wirst du in der Lage sein mit der Malte Marten Method selbstständig weiterzulernen.
-
-**Q: Ich bin nicht musikalisch**
-
-A: Viele Teilnehmer denken, sie seien "nicht musikalisch", bis sie die Handpan ausprobieren. Dieses Instrument ist intuitiv und leicht zugänglich – du brauchst keine Vorkenntnisse oder besonderes Talent. Es geht vor allem darum, dir zuzutrauen etwas Neues zu lernen, Spaß zu haben und deine eigene Verbindung zum Klang zu entdecken.
-
-**Q: Warum so lange? 5 Tage sind mir zu viel**
-
-A: Dieses Programm beinhaltet 2 halbe Tage (An- und Abreise-Tag) und 3 ganze Tage (mit je 2 Workshops und freiem Spielen). Es ist genau darauf ausgelegt, dir in einer entspannten malerisch schönen Umgebung all die Basics mitzugeben, damit du danach klar weißt, ob du danach selbst weitermachen möchtest mit dem Handpan spielen. Aber ich verstehe, dass 5 Tage ein ziemliches Investment sind. Wenn du an 1-Tages-Workshops Interesse hast, melde dich gerne <a href="https://instagram.com/lukasziegler" target="_blank">bei Lukas</a> bzw. schau auf <a href="https://linktr.ee/lukasziegler" target="_blank">seinem Linktree</a> nach, wann die nächsten Termine sind.
-
-**Q: Ich habe keine eigene Handpan**
-
-Kein Problem! Für die 5 Tage kannst du dir eine Handpan über uns ausleihen. Wir haben eine Partnerschaft mit Patera & Yatao und bekommen von ihnen D Kurd Handpans geliehen. So kannst du die Tage voll genießen, ohne dir vorab ein eigenes Instrument anschaffen zu müssen. Wenn du Bedarf an einer Leih-Pan hast, erwähne dies bitte in der Anmelde-Email.
-
-
-**Q: Ich habe bereits eine Handpan, aber keine D-Kurd. Ist das ein Problem?**
-
-Für diese Veranstaltung verwenden wir bewusst Handpans in der D-Kurd-Stimmung, da eine einheitliche Tonleiter das gemeinsame Spielen erleichtert und eine harmonische Klangwelt schafft. Besonders für Anfänger ist dies wichtig, da es die kognitive Last reduziert und ein schnelleres sowie effektiveres Lernen ermöglicht.
-
-In der Handpan-Welt hat es sich mittlerweile etabliert, dass alle Teilnehmer – insbesondere in Beginner- und Online-Kursen – mit D-Kurd Handpans spielen. Fortgeschrittene Kurse gehen später auf andere Skalen ein. Falls du keine eigene Handpan in D-Kurd-Stimmung besitzt, kannst du für das Retreat ganz unkompliziert eine leihen. So kannst du dich voll auf die Musik und das gemeinsame Erlebnis konzentrieren.
-
-
-**Q: Wie läuft das mit dem Yoga? Ist das optional? Welcher Stil wird unterrichtet?**
-
-Das morgendliche Yoga dient als bewusster, energetisierender Einstieg in den Tag und ist für alle Teilnehmer eine wertvolle Ergänzung. Es ist vollkommen optional, jeder kann mitmachen – Vorkenntnisse sind nicht erforderlich. Unterrichtet wird Hatha Yoga, kombiniert mit Elementen aus Animal Flow und Functional Fitness, um die Balance, Kraft und Mobilität zu fördern.
-
----
-
-## Sonst noch was?
-
-> Melde dich gerne bei Lukas via <a href="https://wa.me/qr/OHNIKZZWK43VC1" target="_blank">WhatsApp</a> oder <a href="mailto:retreats@lukasziegler.com?subject=Navis" target="_blank">Email</a>.
-
----
-
-*Diese 5 Tage bieten dir weit mehr als nur ein 1-Tages-Workshop:*
-
-Es ist eine Auszeit vom Alltag – getragen von Klängen, der Natur und in Gemeinschaft. Entdecke deine Leidenschaft für das Handpan-Spielen und erlebe, wie du dadurch voll im Hier & Jetzt ankommst.
-
-Wir freuen uns auf die Tage mit dir.
-
--->
-
-<!--
-## Komm mit!
-
-<a href="mailto:anmeldung@lukasziegler.com?subject=Anmeldung%20Navis%202025" target="_blank" class="button button--primary subscribe-button js-sign-up">Zur Anmeldung</a>
--->
 
 ![Man](/images/retreats/hubird-navis/hubird-4--manuelaclemens.de.jpg#wide)
 _Unser Ausblick vom Hubird, direkt von der Jurte mit Blick Richtung Osten (Foto von [Manuela Clemens](https://manuelaclemens.de))_
