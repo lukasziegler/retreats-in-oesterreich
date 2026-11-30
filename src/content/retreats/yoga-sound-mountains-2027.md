@@ -43,30 +43,30 @@ Vier Tage Bewegung, Klang und Stille in den Bergen: Bei diesem Retreat verbinden
 _Donnerstag (Anreise)_
 
 - **ab 15:00** Ankommen & Check-in
-- **17:00 – 18:30** Abendpraxis „Root & Release" mit Klang
+- **17:00 – 18:30** Abendpraxis „Root & Release“ mit Klang
 - **18:30** Willkommens-Abendessen
 
 _Freitag_
 
-- **7:30 – 9:00** Morgenpraxis „Open & Expand"
+- **7:30 – 9:00** Morgenpraxis „Open & Expand“
 - **9:00 – 10:30** Bio-Frühstücksbuffet
 - Freie Zeit (Spa, Natur, Ausruhen)
 - **13:00 – 14:30** Optionaler Handpan-Workshop
-- **17:00 – 18:30** Abendpraxis „Twist & Let Go"
+- **17:00 – 18:30** Abendpraxis „Twist & Let Go“
 - **18:30** Abendessen & geselliger Abend
 
 _Samstag_
 
-- **7:30 – 9:00** Morgenpraxis „Play & Power"
+- **7:30 – 9:00** Morgenpraxis „Play & Power“
 - **9:00 – 10:30** Frühstück
 - Freie Zeit
 - **13:00 – 14:30** Optionaler Inversions-Workshop
-- **17:00 – 18:30** Abendpraxis „Breathe & Lengthen"
+- **17:00 – 18:30** Abendpraxis „Breathe & Lengthen“
 - **18:30** Abendessen & Spieleabend (open end)
 
 _Sonntag (Abreise)_
 
-- **7:30 – 8:45** Abschlusspraxis „Rise & Shine"
+- **7:30 – 8:45** Abschlusspraxis „Rise & Shine“
 - **9:00 – 10:30** Frühstück
 - **bis 12:00** Verabschiedung & Check-out
 - Optional: Wanderung am Nachmittag
@@ -84,7 +84,7 @@ _Sonntag (Abreise)_
 
 ### Unterkunft & Verpflegung
 
-Wir wohnen im <a href="https://www.rupertus.at/" target="_blank">Biohotel Rupertus</a> in Leogang mit **Vollpension („SinnvollPension")**:
+Wir wohnen im <a href="https://www.rupertus.at/" target="_blank">Biohotel Rupertus</a> in Leogang mit **Vollpension („SinnvollPension“)**:
 
 - Reichhaltiges Bio-Frühstücksbuffet
 - Nachmittagsjause mit Suppe, Salat-Bowls und hausgemachtem Kuchen
