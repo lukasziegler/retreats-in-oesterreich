@@ -15,3 +15,6 @@ node_modules/
 # legacy Jekyll (removed after migration)
 _site/
 Gemfile.lock
+
+# local Claude Code settings
+.claude/settings.local.json
