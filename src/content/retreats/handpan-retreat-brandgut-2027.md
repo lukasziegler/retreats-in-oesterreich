@@ -128,7 +128,7 @@ Veranstalter dieses Komplettangebots ist das <a href="https://www.brandgut.at/pa
 _Mittwoch (Anreise)_
 
 - **15:00 – 17:00** Ankommen
-- **18:30** Abendessen
+- **18:00** Abendessen
 - **20:00** Kennenlernen & Opening Circle mit den ersten Handpan-Klängen
 
 _Donnerstag / Freitag / Samstag_
@@ -209,7 +209,7 @@ Melde dich zusammen mit einer weiteren Person an und ihr erhaltet jeweils **50 �
 **Im Preis beinhaltet:**
 
 - 4 Übernachtungen mit Wohlfühlatmosphäre im <a href="https://www.brandgut.at/" target="_blank">brandgut</a>
-- Halbpension mit Brunch um 9 Uhr, kleinen Snacks am Nachmittag und gemeinsamem 3-Gänge-Abendessen um 18:30 Uhr
+- Halbpension mit Brunch um 9 Uhr, kleinen Snacks am Nachmittag und gemeinsamem 3-Gänge-Abendessen (am Anreisetag um 18 Uhr, sonst um 18:30 Uhr)
 - Täglicher Zugang zum Wellness-Bereich des Hotels
 - Individuelle 1-zu-1 Betreuung durch Alex und Lukas
 - Das gesamte Kursprogramm (mit Handpan-Unterricht und täglicher Meditation + Yoga)
