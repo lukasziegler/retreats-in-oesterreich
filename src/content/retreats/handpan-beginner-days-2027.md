@@ -132,7 +132,7 @@ Veranstalterin dieses Komplettangebots ist das Hotel <a href="https://www.brandg
 _Donnerstag (Anreise)_
 
 - **15:00 – 17:00** Ankommen
-- **18:30** Abendessen
+- **18:00** Abendessen
 - **20:00** Kennenlernen & Opening Circle mit den ersten Handpan-Klängen
 
 _Freitag / Samstag_
@@ -205,7 +205,7 @@ Bei gemeinsamer Buchung zu zweit: **−50 € pro Person**.
 **Im Preis beinhaltet:**
 
 - 3 Übernachtungen mit Wohlfühlatmosphäre im <a href="https://www.brandgut.at/" target="_blank">brandgut</a>
-- Halbpension mit Brunch um 9 Uhr, kleinen Snacks am Nachmittag und gemeinsamem 3-Gänge-Abendessen um 18:30 Uhr
+- Halbpension mit Brunch um 9 Uhr, kleinen Snacks am Nachmittag und gemeinsamem 3-Gänge-Abendessen (am Anreisetag um 18 Uhr, sonst um 18:30 Uhr)
 - Täglicher Zugang zum Wellness-Bereich des Hotels
 - Handpan-Unterricht nach der Malte Marten Method, mit individueller Betreuung durch Lukas, die Yogalehrerin und eine zusätzliche Assistenz
 - 3 Yogastunden (mit Meditation und Pranayama)
