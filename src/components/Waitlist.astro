@@ -5,7 +5,7 @@
  * be segmented and contacted per retreat.
  */
 import { waitlist } from "../data/settings";
-import { waitlistState, type Retreat } from "../utils/retreats";
+import { bookingAnchor, waitlistState, type Retreat } from "../utils/retreats";
 
 interface Props {
   retreat: Retreat;
@@ -29,7 +29,11 @@ const idPrefix = `waitlist-${retreat.id}`;
 
 {
   show && (
-    <section class="waitlist" aria-labelledby={`${idPrefix}-title`}>
+    <section
+      class="waitlist"
+      id={state === "soon" ? bookingAnchor : undefined}
+      aria-labelledby={`${idPrefix}-title`}
+    >
       <h2 class="waitlist__title" id={`${idPrefix}-title`}>
         {title}
       </h2>

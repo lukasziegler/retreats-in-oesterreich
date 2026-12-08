@@ -65,7 +65,7 @@ export const blog = {
   /** Cards revealed per click on "Mehr laden". */
   loadMoreStep: 6,
   loadMoreLabel: "Mehr laden",
-  /** Status badges on retreat cards. */
+  /** Status badges on retreat cards; statusSoon only in the retreat page header. */
   statusPast: "Vergangen",
   statusSoon: "Buchung bald möglich",
   statusWaitlist: "Warteliste",

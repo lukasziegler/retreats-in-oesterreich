@@ -14,6 +14,7 @@ import {
   allRetreats,
   bookingAnchor,
   isUpcoming,
+  waitlistState,
   type Retreat,
 } from "../utils/retreats";
 import { blog, author as siteAuthor } from "../data/settings";
@@ -41,10 +42,24 @@ const {
   bookable,
 } = retreat.data;
 
-// "Jetzt buchbar" pill in the header: same rule as the card badge. Links to
-// the first booking widget (BookingBlock) or, without one, to a markdown
-// element with id="buchung" (e.g. the first "Zur Buchung" button).
-const showBookable = bookable && !waitlist && isUpcoming(retreat);
+// Status pill in the header, own row above the tags:
+// - "Jetzt buchbar": same rule as the card badge. Links to the first booking
+//   widget (BookingBlock) or, without one, to a markdown element with
+//   id="buchung" (e.g. the first "Zur Buchung" button).
+// - "Buchung bald möglich" (waitlist: soon): retreat page only, not on cards.
+//   Links to the interest list (Waitlist.astro) when that form is shown.
+const upcomingRetreat = isUpcoming(retreat);
+const headerStatus = !upcomingRetreat
+  ? null
+  : waitlist === "soon"
+    ? {
+        label: blog.statusSoon,
+        modifier: "soon",
+        linked: waitlistState(retreat) === "soon",
+      }
+    : bookable && !waitlist
+      ? { label: blog.statusBookable, modifier: "bookable", linked: true }
+      : null;
 
 const { Content } = await render(retreat);
 
@@ -128,11 +143,22 @@ const jsonLd = {
         <div class="col col-6 col-d-12">
           <div class="post__info">
             {
-              showBookable && (
+              headerStatus && (
                 <div class="post__tags post__tags--status">
-                  <a href={`#${bookingAnchor}`} class="post__status">
-                    {blog.statusBookable}
-                  </a>
+                  {headerStatus.linked ? (
+                    <a
+                      href={`#${bookingAnchor}`}
+                      class={`post__status post__status--${headerStatus.modifier}`}
+                    >
+                      {headerStatus.label}
+                    </a>
+                  ) : (
+                    <span
+                      class={`post__status post__status--${headerStatus.modifier}`}
+                    >
+                      {headerStatus.label}
+                    </span>
+                  )}
                 </div>
               )
             }

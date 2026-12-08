@@ -41,13 +41,13 @@ const href = linkExternal && external_url ? external_url : internalUrl;
 const externalAttrs =
   linkExternal && external_url ? { target: "_blank", rel: "noopener" } : {};
 
-// Status badge: past / booking opens soon / waitlist (e.g. fully booked) /
-// booking open
+// Status badge: past / waitlist (e.g. fully booked) / booking open.
+// "Booking opens soon" shows on the retreat page only (RetreatPage.astro).
 const upcomingRetreat = isUpcoming(retreat);
 const status = !upcomingRetreat
   ? { label: blog.statusPast, modifier: "past" }
   : waitlist === "soon"
-    ? { label: blog.statusSoon, modifier: "soon" }
+    ? null
     : waitlist === true
       ? { label: blog.statusWaitlist, modifier: "waitlist" }
       : bookable
