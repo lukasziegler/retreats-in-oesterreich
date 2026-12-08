@@ -55,6 +55,11 @@ html {
   &.zoom-is-visible {
     overflow: hidden;
   }
+
+  /* Smooth in-page anchor jumps (e.g. "Jetzt buchbar" → #buchung) */
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
