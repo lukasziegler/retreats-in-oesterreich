@@ -10,6 +10,7 @@ gallery:
   - "/images/people/lukas-ziegler/lukas-handpan-orangerie--c-johannes.olszewski.jpg"
 tags: [yoga, handpan, salzburg]
 featured: true
+bookable: true
 ---
 
 ## 17. - 20. Juni 2027

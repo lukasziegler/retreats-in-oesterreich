@@ -1284,6 +1284,12 @@ table td {
     color: var(--white);
     background-color: rgba(0, 0, 0, 0.55);
   }
+
+  /* Darkened primary color so white text stays readable (WCAG AA) */
+  &.article__status--bookable {
+    color: var(--white);
+    background-color: color-mix(in srgb, var(--primary-color) 75%, black);
+  }
 }
 
 .article[hidden] {

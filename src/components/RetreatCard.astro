@@ -34,13 +34,15 @@ const {
   end_date,
   external_url,
   waitlist,
+  bookable,
 } = retreat.data;
 const internalUrl = `/${retreat.id}/`;
 const href = linkExternal && external_url ? external_url : internalUrl;
 const externalAttrs =
   linkExternal && external_url ? { target: "_blank", rel: "noopener" } : {};
 
-// Status badge: past / booking opens soon / waitlist (e.g. fully booked)
+// Status badge: past / booking opens soon / waitlist (e.g. fully booked) /
+// booking open
 const upcomingRetreat = isUpcoming(retreat);
 const status = !upcomingRetreat
   ? { label: blog.statusPast, modifier: "past" }
@@ -48,7 +50,9 @@ const status = !upcomingRetreat
     ? { label: blog.statusSoon, modifier: "soon" }
     : waitlist === true
       ? { label: blog.statusWaitlist, modifier: "waitlist" }
-      : null;
+      : bookable
+        ? { label: blog.statusBookable, modifier: "bookable" }
+        : null;
 ---
 
 <div class:list={["article col", columns, className]} hidden={hidden}>
