@@ -1284,12 +1284,6 @@ table td {
     color: var(--white);
     background-color: rgba(0, 0, 0, 0.55);
   }
-
-  /* Darkened primary color so white text stays readable (WCAG AA) */
-  &.article__status--bookable {
-    color: var(--white);
-    background-color: color-mix(in srgb, var(--primary-color) 75%, black);
-  }
 }
 
 .article[hidden] {
@@ -2136,13 +2130,38 @@ table td {
     }
   }
 
+  /* "Jetzt buchbar" pill (RetreatPage.astro), own row above the tags,
+     links to the booking anchor */
+  .post__status {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 0 0 4px 0;
+    font-size: 15px;
+    line-height: 1;
+    font-weight: 600;
+    border-radius: 30px;
+    color: var(--white);
+    background-color: var(--primary-color);
+
+    &:hover {
+      color: var(--white);
+      background-color: color-mix(in srgb, var(--primary-color) 85%, black);
+    }
+  }
+
   @media (max-width: 768px) {
     margin-bottom: 12px;
 
-    .post__tag {
+    .post__tag,
+    .post__status {
       font-size: 14px;
     }
   }
+}
+
+/* Booking anchor target of the "Jetzt buchbar" pill: keep some air above */
+#buchung {
+  scroll-margin-top: 40px;
 }
 
 .post__title,
@@ -2339,7 +2358,6 @@ table td {
       aspect-ratio: 1;
     }
   }
-
 }
 
 /* 2 tiles, both the same size: stacked on desktop (4:3, the large tile

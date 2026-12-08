@@ -19,7 +19,7 @@ bookable: true
 
 Vier Tage Bewegung, Klang und Stille in den Bergen: Bei diesem Retreat verbinden wir dynamisches Yoga mit erdenden Klangreisen. Vom **17. bis 20. Juni 2027** sind wir im <a href="https://www.rupertus.at/" target="_blank">Biohotel Rupertus</a> in Leogang – einem familiengeführten Bio-Hotel mit Spa, Blick auf die Leoganger Steinberge und Wald- und Wanderwegen direkt vor der Haustür.
 
-<a href="https://connysturmyoga.com/retreats/yoga-sound-mountains" target="_blank" class="button button--primary subscribe-button js-sign-up">Zur Buchung</a>
+<a id="buchung" href="https://connysturmyoga.com/retreats/yoga-sound-mountains" target="_blank" class="button button--primary subscribe-button js-sign-up">Zur Buchung</a>
 
 **Was dich erwartet:**
 
