@@ -3,6 +3,13 @@ import { blog, waitlist } from "../data/settings";
 
 export type Retreat = CollectionEntry<"retreats">;
 
+/**
+ * Anchor of the booking target on a retreat page: the first BookingBlock
+ * gets this id (repeats become "buchung-2", …); retreats without one set
+ * id="buchung" on their first booking button in the markdown.
+ */
+export const bookingAnchor = "buchung";
+
 /** All retreats, newest (by start date) first. */
 export async function allRetreats(): Promise<Retreat[]> {
   const retreats = await getCollection("retreats");

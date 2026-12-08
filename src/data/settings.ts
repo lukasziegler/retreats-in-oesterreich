@@ -69,6 +69,7 @@ export const blog = {
   statusPast: "Vergangen",
   statusSoon: "Buchung bald möglich",
   statusWaitlist: "Warteliste",
+  statusBookable: "Jetzt buchbar",
 } as const;
 
 export const mailchimp = {

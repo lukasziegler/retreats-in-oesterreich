@@ -10,7 +10,12 @@
 import Icon from "./Icon.astro";
 import Waitlist from "./Waitlist.astro";
 import { bookingCta } from "../data/settings";
-import { isUpcoming, waitlistState, type Retreat } from "../utils/retreats";
+import {
+  bookingAnchor,
+  isUpcoming,
+  waitlistState,
+  type Retreat,
+} from "../utils/retreats";
 
 interface Props {
   retreat: Retreat;
@@ -28,7 +33,7 @@ const titleId = `booking-${retreat.id}-title`;
     <Waitlist retreat={retreat} />
   ) : (
     showBooking && (
-      <section class="booking-cta" aria-labelledby={titleId}>
+      <section class="booking-cta" id={bookingAnchor} aria-labelledby={titleId}>
         <h2 class="booking-cta__title" id={titleId}>
           {bookingCta.title}
         </h2>

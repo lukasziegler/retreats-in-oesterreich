@@ -29,6 +29,11 @@ const retreats = defineCollection({
      */
     waitlist: z.union([z.boolean(), z.literal("soon")]).optional(),
     /**
+     * Booking is open: shows the "Jetzt buchbar" badge on cards of upcoming
+     * retreats. A set `waitlist` takes precedence.
+     */
+    bookable: z.boolean().default(false),
+    /**
      * Testimonial slider (Testimonials.astro). Placed where the markdown
      * contains `<div data-slot="testimonials"></div>`, otherwise after the
      * content.
