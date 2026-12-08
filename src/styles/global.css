@@ -2159,6 +2159,15 @@ table td {
   }
 }
 
+/* Status row above the tags: half the usual gap (20+4 / 12+4 px) */
+.post__tags.post__tags--status {
+  margin-bottom: 8px;
+
+  @media (max-width: 768px) {
+    margin-bottom: 4px;
+  }
+}
+
 /* Booking anchor target of the "Jetzt buchbar" pill: keep some air above */
 #buchung {
   scroll-margin-top: 40px;
