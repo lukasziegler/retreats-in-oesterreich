@@ -1,0 +1,56 @@
+# Quick security check for pull requests that touch dependencies or
+# workflows. Complements the monthly security audit (Claude scheduled task)
+# and GitHub's Dependabot alerts.
+#
+# Read-only: no secrets, no write permissions, runs on `pull_request`
+# (never `pull_request_target`), so PRs from forks can't abuse it.
+name: Security check
+
+on:
+  pull_request:
+    paths:
+      - package.json
+      - package-lock.json
+      - .node-version
+      - .github/workflows/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dependency-review:
+    # Flags newly added or changed packages with known vulnerabilities
+    # or incompatible licenses compared to the base branch.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+
+  npm-audit:
+    # Fails on high/critical advisories anywhere in the dependency tree.
+    # Moderate/low ones are reported in the log and by the monthly audit.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - run: npm audit --audit-level=high
+
+  actionlint:
+    # Lints workflow files, including script injection via untrusted
+    # `${{ github.event.* }}` expressions in `run:` steps.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download actionlint
+        run: bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.12/scripts/download-actionlint.bash) 1.7.12
+      - run: ./actionlint -color
