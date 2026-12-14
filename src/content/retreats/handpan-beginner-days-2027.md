@@ -36,7 +36,7 @@ bookable: true
 booking:
   url: https://www.brandgut.at/pauschalen/handpan-retreat/
   label: Beginner Days beim brandgut buchen
-  text: "Max. ca. 12 Teilnehmende – ab 873 € pro Person inkl. 3 Nächten mit Halbpension und Retreat-Programm (zzgl. Ortstaxe; Leih-Handpan optional 80 €). Veranstalterin: Hotel brandgut, Viehhofen. Buchung, Vertrag und Zahlung erfolgen über brandgut."
+  text: "Max. ca. 15 Teilnehmende – ab 873 € pro Person inkl. 3 Nächten mit Halbpension und Retreat-Programm (zzgl. Ortstaxe; Leih-Handpan optional 80 €). Veranstalterin: Hotel brandgut, Viehhofen. Buchung, Vertrag und Zahlung erfolgen über brandgut."
   highlights:
     - Kostenlos stornierbar bis 3 Monate vor Anreise
     - "Bei gemeinsamer Buchung zu zweit: −50 € pro Person"
@@ -117,7 +117,7 @@ Falls du schon länger spielst und tiefer eintauchen möchtest, dann schau dir u
 **Was dieses Event besonders macht:**
 
 - 4-Tage **Auszeit in den Bergen**, in einer traumhaften Retreat-Location im Glemmtal/Viehhofen – zwischen Zell am See und Saalbach Hinterglemm <br> (1,5 Stunden entfernt von Salzburg, Kufstein, Chiemsee)
-- **Kleine Gruppe** mit max. ca. 12 Teilnehmenden
+- **Kleine Gruppe** mit max. ca. 15 Teilnehmenden
 - **Keine Vorkenntnisse notwendig**
 - **Kein eigenes Instrument** notwendig – für alle steht eine Leih-Handpan bereit (80 €)
 - Handpans **mehrerer beliebter Hersteller** können vor Ort ausprobiert werden (<a href="https://maginstruments.com/" target="_blank">MAG</a>, <a href="https://yataoshop.com/" target="_blank">Yatao</a>, <a href="https://www.paterahandpan.com/" target="_blank">Patera</a>)
@@ -164,7 +164,7 @@ _Sonntag (Abreise)_
 
 Die Handpan-Workshops werden auf Basis der **D-Kurd** Handpanskala unterrichtet. Bitte mit einer D-Kurd in 440Hz kommen oder dir eine ausleihen. **Kein eigenes Instrument nötig:** Für alle steht eine Leih-Handpan bereit (80 €). Kaufst du im Anschluss eine Handpan über mich, wird die Leihgebühr erlassen.
 
-Es sind **keine Vorkenntnisse** notwendig. Du wirst Schritt für Schritt an den Umgang und die Spielweise herangeführt, und in der kleinen Gruppe (max. ca. 12 Teilnehmende) können Lukas, die Yogalehrerin und die Assistenz individuell auf dich eingehen. Die Beginner Days sind für reine Einsteiger:innen gedacht, die noch keine Erfahrung mit der Handpan haben. Wir behandeln die Grundlagen der <a href="https://www.maltemartenmethod.com/the-method" target="_blank">Malte Marten Methode</a>, Lukas gibt dir die Tools für freies Spielen mit, und mit dem MMM-Booklet kannst du alles zu Hause nachschlagen.
+Es sind **keine Vorkenntnisse** notwendig. Du wirst Schritt für Schritt an den Umgang und die Spielweise herangeführt, und in der kleinen Gruppe (max. ca. 15 Teilnehmende) können Lukas, die Yogalehrerin und die Assistenz individuell auf dich eingehen. Die Beginner Days sind für reine Einsteiger:innen gedacht, die noch keine Erfahrung mit der Handpan haben. Wir behandeln die Grundlagen der <a href="https://www.maltemartenmethod.com/the-method" target="_blank">Malte Marten Methode</a>, Lukas gibt dir die Tools für freies Spielen mit, und mit dem MMM-Booklet kannst du alles zu Hause nachschlagen.
 
 Auch für die **3 Yogastunden** sind keine Yoga-Vorkenntnisse notwendig. Das morgendliche Yoga mit Meditation, Pranayama (Atemübungen) und Hatha Yoga ist ein sanfter, energetisierender Start in den Tag – und die perfekte Vorbereitung, um entspannt und offen in die Handpan-Workshops zu gehen.
 
