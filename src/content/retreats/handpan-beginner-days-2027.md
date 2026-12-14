@@ -32,7 +32,7 @@ gallery:
 tags: [handpan, yoga, salzburg]
 price: 873
 featured: true
-waitlist: soon
+bookable: true
 booking:
   url: https://www.brandgut.at/pauschalen/handpan-retreat/
   label: Beginner Days beim brandgut buchen
@@ -268,16 +268,12 @@ Wir behalten uns vor, in dringenden Fällen das Retreat abzusagen. In diesen Fä
 
 > Zur Anmeldung oder für Fragen
 
-Die Buchung beim brandgut öffnet in Kürze. Trag dich ganz unten auf der Seite in die Warteliste ein, dann erfährst du als Erste:r, sobald du deinen Platz sichern kannst – unverbindlich.
-
-<!--
 Veranstalterin: Hotel brandgut, Viehhofen. Buchung, Vertrag und Zahlung erfolgen über brandgut.
 
-- Anmeldung direkt über <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank">die Webseite vom brandgut</a><br />(dort auf <b>"Jetzt anfragen"</b> klicken),
+- Anmeldung direkt über <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank">die Webseite vom brandgut</a><br />(dort auf <b>"Jetzt buchen"</b> klicken),
 - oder per E-Mail an <a href="mailto:info@brandgut.at">info@brandgut.at</a>.
 
 <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank" class="button button--primary subscribe-button js-sign-up">Beginner Days beim brandgut buchen</a>
--->
 
 <b>Noch Fragen zum Kursinhalt?</b>
 

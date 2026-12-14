@@ -32,9 +32,9 @@ gallery:
 tags: [handpan, yoga, salzburg]
 price: 1014
 featured: true
-waitlist: soon
+bookable: true
 booking:
-  url: https://www.brandgut.at/pauschalen/handpan-retreat/
+  url: https://www.brandgut.at/pauschalen/handpan-yoga-retreat-in-den-bergen/
   label: Retreat beim brandgut buchen
   text: Die Plätze sind begrenzt – sichere dir deinen Platz direkt beim brandgut.
   highlights:
@@ -119,7 +119,7 @@ Falls du noch Anfänger:in bist, dann schau dir unser Retreat im Herbst an:<br>
 - Handpans **mehrerer beliebter Hersteller** können vor Ort ausprobiert werden (<a href="https://maginstruments.com/" target="_blank">MAG</a>, <a href="https://yataoshop.com/" target="_blank">Yatao</a>, <a href="https://www.paterahandpan.com/" target="_blank">Patera</a>)
 - Ein perfekt **aufeinander abgestimmtes Programm** mit Handpan-Unterricht, Yoga, Meditation und Wohlfühlatmosphäre im brandgut wartet auf dich
 
-Veranstalter dieses Komplettangebots ist das <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank">brandgut – Resort meets distillery</a> (Viehhofen, Salzburg). Die Buchung erfolgt direkt beim brandgut. Alex und Lukas begleiten dich vor Ort als Yoga- bzw. Handpan-Kursleiter.
+Veranstalter dieses Komplettangebots ist das <a href="https://www.brandgut.at/pauschalen/handpan-yoga-retreat-in-den-bergen/" target="_blank">brandgut – Resort meets distillery</a> (Viehhofen, Salzburg). Die Buchung erfolgt direkt beim brandgut. Alex und Lukas begleiten dich vor Ort als Yoga- bzw. Handpan-Kursleiter.
 
 <div data-slot="booking"></div>
 
@@ -222,7 +222,7 @@ Melde dich zusammen mit einer weiteren Person an und ihr erhaltet jeweils **50 �
 
 **Wissenswertes:**
 
-- Nach der Buchung <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank">über die brandgut Webseite</a> erhältst du deine Rechnung über die Gesamtkosten direkt vom Hotel.
+- Nach der Buchung <a href="https://www.brandgut.at/pauschalen/handpan-yoga-retreat-in-den-bergen/" target="_blank">über die brandgut Webseite</a> erhältst du deine Rechnung über die Gesamtkosten direkt vom Hotel.
 - Mit dem <a href="https://www.guestmobilityticket.at/" target="_blank">Salzburger Guest Mobility Ticket</a> fährst du während deines Aufenthalts kostenlos mit Bus und Bahn im Bundesland Salzburg – auch bei der An- und Abreise ab Salzburg. Das Ticket bekommst du über den QR-Code in deinem Online-Check-in beim brandgut.
 - Veranstalter dieses Pauschalangebots ist die Brandgut KG (5752 Viehhofen, Österreich). Buchung und Vertragsabschluss erfolgen direkt beim brandgut. Lukas Ziegler (Handpan) und Alex Pichler (Yoga) gestalten das Kursprogramm im Auftrag des Veranstalters.
 
@@ -270,14 +270,10 @@ Wir behalten uns vor, in dringenden Fällen das Retreat abzusagen. In diesen Fä
 
 > Zur Anmeldung oder für Fragen
 
-Die Buchung beim brandgut öffnet in Kürze. Trag dich ganz unten auf der Seite in die Warteliste ein, dann erfährst du als Erste:r, sobald du deinen Platz sichern kannst – unverbindlich.
-
-<!--
-- Anmeldung direkt über <a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank">die Webseite vom brandgut</a><br />(dort auf <b>"Jetzt anfragen"</b> klicken),
+- Anmeldung direkt über <a href="https://www.brandgut.at/pauschalen/handpan-yoga-retreat-in-den-bergen/" target="_blank">die Webseite vom brandgut</a><br />(dort auf <b>"Jetzt buchen"</b> klicken),
 - oder per E-Mail an <a href="mailto:info@brandgut.at">info@brandgut.at</a>.
 
-<a href="https://www.brandgut.at/pauschalen/handpan-retreat/" target="_blank" class="button button--primary subscribe-button js-sign-up">Retreat beim brandgut buchen</a>
--->
+<a href="https://www.brandgut.at/pauschalen/handpan-yoga-retreat-in-den-bergen/" target="_blank" class="button button--primary subscribe-button js-sign-up">Retreat beim brandgut buchen</a>
 
 <b>Noch Fragen zum Kursinhalt?</b>
 
