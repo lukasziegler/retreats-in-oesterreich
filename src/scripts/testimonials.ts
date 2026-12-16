@@ -29,6 +29,22 @@ function initOne(root: HTMLElement): void {
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let active = -1;
 
+  /** scrollLeft at which each slide snaps (its scroll-snap-align against
+   *  the track scroll-padding), clamped to the scrollable range. */
+  function snapTargets(): number[] {
+    const max = track!.scrollWidth - track!.clientWidth;
+    const trackLeft = track!.getBoundingClientRect().left;
+    const padding = parseFloat(getComputedStyle(track!).scrollPaddingLeft) || 0;
+    return slides.map((slide) => {
+      const rect = slide.getBoundingClientRect();
+      const left = track!.scrollLeft + rect.left - trackLeft;
+      const target = getComputedStyle(slide).scrollSnapAlign.includes("center")
+        ? left - (track!.clientWidth - rect.width) / 2
+        : left - padding;
+      return Math.max(0, Math.min(max, target));
+    });
+  }
+
   function update(): void {
     const max = track!.scrollWidth - track!.clientWidth;
     const progress = max > 0 ? Math.min(1, track!.scrollLeft / max) : 0;
@@ -38,7 +54,17 @@ function initOne(root: HTMLElement): void {
       String((1 + progress * (total - 1)) / total),
     );
 
-    const index = Math.round(progress * (total - 1));
+    // Active = slide whose snap position is closest (slides may differ in
+    // width, e.g. the narrower video card on mobile)
+    const targets = snapTargets();
+    let index = 0;
+    targets.forEach((target, i) => {
+      if (
+        Math.abs(target - track!.scrollLeft) <
+        Math.abs(targets[index] - track!.scrollLeft)
+      )
+        index = i;
+    });
     if (index === active) return;
     active = index;
     slides.forEach((slide, i) =>
@@ -50,10 +76,7 @@ function initOne(root: HTMLElement): void {
   }
 
   function goTo(index: number): void {
-    const slide = slides[Math.max(0, Math.min(total - 1, index))];
-    // Center the slide; scroll-snap corrects the rest (mobile snaps to start)
-    const left =
-      slide.offsetLeft - (track!.clientWidth - slide.offsetWidth) / 2;
+    const left = snapTargets()[Math.max(0, Math.min(total - 1, index))];
     track!.scrollTo({
       left,
       behavior: reducedMotion.matches ? "auto" : "smooth",

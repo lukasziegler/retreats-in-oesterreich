@@ -3259,18 +3259,15 @@ table td {
   /* Visible strip: gutter | slide | gap | peek of the next slide */
   --gutter: calc(var(--space-unit) * 2);
   --gap: 24px;
-  --slide-w: min(660px, 100vw - 240px);
+  /* Active slide = width of the text column (cqi resolves against this
+     container), so head, card and controls align with the text. On narrow
+     desktops/tablets it shrinks so ~15 % of the next card stays visible
+     (text column starts at 50vw - 50cqi). */
+  --slide-w: min(100cqi, 35vw + 50cqi - var(--gap));
 
-  /* Break out of the 740px text column to full viewport width */
-  width: 100vw;
-  margin: 64px calc(50% - 50vw) 56px;
-
-  /* Head and controls line up with the active card */
-  .testimonials__head,
-  .testimonials__controls {
-    width: var(--slide-w);
-    margin-inline: auto;
-  }
+  /* Head and controls stay in the text column; only the track breaks out */
+  container-type: inline-size;
+  margin: 64px 0 56px;
 
   .testimonials__head {
     margin-bottom: 24px;
@@ -3294,8 +3291,13 @@ table td {
   .testimonials__track {
     display: flex;
     gap: var(--gap);
-    /* First and last slide can be centered */
-    padding: 8px calc(50vw - var(--slide-w) / 2);
+    /* Full viewport width; every slide (also the last) can snap to the
+       left edge of the text column */
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    padding-block: 8px;
+    padding-inline: calc(50vw - 50cqi) calc(50vw + 50cqi - var(--slide-w));
+    scroll-padding-inline: calc(50vw - 50cqi) 0;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
@@ -3320,7 +3322,8 @@ table td {
     padding: 32px 40px 28px;
     border-radius: 24px;
     background: var(--testimonial-background);
-    scroll-snap-align: center;
+    /* Left edge on the text column (track scroll-padding) */
+    scroll-snap-align: start;
     transition: opacity 0.3s;
 
     /* Quote mark: the glyph sits high in its box, so clip the empty part */
@@ -3334,6 +3337,50 @@ table td {
       line-height: 0.95;
       color: var(--primary-color);
     }
+  }
+
+  /* Video card: as wide as its content (name left, portrait video right;
+     stacked on mobile), so the next card shows. Beats the generic
+     responsive-iframe rule of .post__content. */
+  .testimonial--video {
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: auto auto;
+    grid-template-rows: 1fr auto;
+    column-gap: 40px;
+    padding: 24px;
+
+    &::before {
+      content: none;
+    }
+
+    .testimonial__video {
+      grid-area: 1 / 2 / span 2;
+      width: auto;
+      height: 400px;
+      aspect-ratio: 9 / 16;
+      border-radius: 16px;
+      background-color: var(--border-second-color);
+    }
+
+    .testimonial__quote {
+      align-self: center;
+    }
+
+    .testimonial__meta {
+      grid-area: 2 / 1;
+    }
+  }
+
+  /* "Erfahrungsbericht von" above the name, as light as the date */
+  .testimonial__label {
+    font-size: 14px;
+    color: var(--text-second-color);
+  }
+
+  /* Inactive video: a click selects the slide instead of starting playback */
+  &.is-ready .testimonial:not(.is-active) .testimonial__video {
+    pointer-events: none;
   }
 
   /* Neighbours recede once the script knows the active slide; a click
@@ -3416,6 +3463,8 @@ table td {
     align-items: center;
     gap: 20px;
     margin-top: 28px;
+    /* Arrows end flush with the active card */
+    max-width: var(--slide-w);
   }
 
   /* Without JS the track still scrolls natively, but nothing would update */
@@ -3482,18 +3531,15 @@ table td {
   @media (max-width: 768px) {
     /* Gap = gutter, so the previous slide ends exactly at the screen edge */
     --gap: var(--gutter);
+    /* Tablet: about a fifth of the next card peeks in */
     --peek: 24px;
-    --slide-w: calc(100vw - var(--gutter) - var(--gap) - var(--peek));
+    --slide-w: calc((100vw - var(--gutter) - var(--gap) - var(--peek)) * 0.85);
 
     margin-block: 56px 48px;
 
-    .testimonials__head,
-    .testimonials__controls {
-      width: calc(100% - 2 * var(--gutter));
-    }
-
     .testimonials__track {
-      padding-inline: var(--gutter) calc(var(--gap) + var(--peek));
+      /* End padding lets the last slide snap to the left edge too */
+      padding-inline: var(--gutter) calc(100vw - var(--gutter) - var(--slide-w));
       scroll-padding-inline: var(--gutter);
     }
 
@@ -3514,13 +3560,44 @@ table td {
       font-size: 17px;
     }
 
+    /* Same inset around the video on all sides */
+    .testimonial--video {
+      padding: 22px;
+    }
+
     .testimonials__arrows {
       display: none;
     }
   }
 
+  /* Phone: only about 10 % of the next card peeks in */
   @media (max-width: 576px) {
     --gutter: calc(var(--space-unit) + 4px);
+    --slide-w: calc(90vw - var(--gutter) - var(--gap));
+
+    /* Video stacked: narrower card with a larger video */
+    .testimonial--video {
+      flex-basis: min(260px, 70vw);
+      /* Hug the content instead of stretching to the tallest quote */
+      align-self: flex-start;
+      grid-template-columns: 1fr;
+      grid-template-rows: auto 1fr;
+      /* Same inset around the video as the avatar has to the left */
+      padding: 20px 20px 22px;
+
+      .testimonial__video {
+        grid-area: auto;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+      }
+
+      .testimonial__meta {
+        grid-area: auto;
+        align-self: end;
+        margin-top: 20px;
+      }
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

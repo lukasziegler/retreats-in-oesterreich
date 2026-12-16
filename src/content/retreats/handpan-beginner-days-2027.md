@@ -42,6 +42,9 @@ booking:
     - "Bei gemeinsamer Buchung zu zweit: −50 € pro Person"
     - Keine Vorkenntnisse und kein eigenes Instrument nötig
 testimonials:
+  - video: 79ni13J7YeE
+    name: Andrea
+    date: Mai 2026
   - quote: "Ein wunderbares Handpan-Retreat für Anfänger! Lukas und Alex haben mit Leichtigkeit und Herzblut eine entspannte und stimmige Mischung aus Yoga und Handpan geschaffen – einfach schön!"
     date: September 2025
   - quote: "Das Retreat von Lukas & Alex war eine wunderschöne Auszeit. Ich bin ohne große Erwartungen bezüglich dem Handpanspielen hergekommen und möchte jetzt unbedingt weiterspielen! Lukas hat sein Können toll vermittelt & die Yogastunden von Alex waren ein super schöner Start in den Tag! Die beiden haben sehr gut auf die Bedürfnisse aller geachtet und jeder konnte so sein, wie er wollte. Auch die Natur/Umgebung, Unterkunft & Verpflegung waren ein Highlight! Ich komme gerne wieder! Danke!"
@@ -117,7 +120,7 @@ Falls du schon länger spielst und tiefer eintauchen möchtest, dann schau dir u
 **Was dieses Event besonders macht:**
 
 - 4-Tage **Auszeit in den Bergen**, in einer traumhaften Retreat-Location im Glemmtal/Viehhofen – zwischen Zell am See und Saalbach Hinterglemm <br> (1,5 Stunden entfernt von Salzburg, Kufstein, Chiemsee)
-- **Kleine Gruppe** mit max. ca. 15 Teilnehmenden
+- **Kleine Gruppe** mit max. ca. 15 Teilnehmenden – zum Üben teilen wir die Gruppe nach Möglichkeit immer wieder in Kleingruppen auf. Dafür stehen uns mehrere Räume zur Verfügung.
 - **Keine Vorkenntnisse notwendig**
 - **Kein eigenes Instrument** notwendig – für alle steht eine Leih-Handpan bereit (80 €)
 - Handpans **mehrerer beliebter Hersteller** können vor Ort ausprobiert werden (<a href="https://maginstruments.com/" target="_blank">MAG</a>, <a href="https://yataoshop.com/" target="_blank">Yatao</a>, <a href="https://www.paterahandpan.com/" target="_blank">Patera</a>)

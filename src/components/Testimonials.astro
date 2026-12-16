@@ -41,14 +41,27 @@ const pad = (n: number) => String(n).padStart(2, "0");
       <div class="testimonials__track" id={`${id}-track`} tabindex="0">
         {items.map((item, i) => (
           <figure
-            class="testimonial"
+            class:list={["testimonial", { "testimonial--video": item.video }]}
             role="group"
-            aria-roledescription="Zitat"
+            aria-roledescription={item.video ? "Video" : "Zitat"}
             aria-label={`${i + 1} von ${total}`}
           >
-            <blockquote class="testimonial__quote">
-              <p>{item.quote}</p>
-            </blockquote>
+            {item.video && (
+              <iframe
+                class="testimonial__video"
+                src={`https://www.youtube-nocookie.com/embed/${item.video}`}
+                title={`${texts.videoLabel} ${item.name ?? ""}`.trim()}
+                loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              />
+            )}
+            {item.quote && (
+              <blockquote class="testimonial__quote">
+                <p>{item.quote}</p>
+              </blockquote>
+            )}
             {(item.name || item.date) && (
               <figcaption class="testimonial__meta">
                 {item.name && (
@@ -57,6 +70,9 @@ const pad = (n: number) => String(n).padStart(2, "0");
                   </span>
                 )}
                 <span class="testimonial__source">
+                  {item.video && item.name && (
+                    <span class="testimonial__label">{texts.videoLabel}</span>
+                  )}
                   {item.name && (
                     <span class="testimonial__name">{item.name}</span>
                   )}

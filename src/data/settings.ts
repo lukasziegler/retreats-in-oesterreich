@@ -97,6 +97,8 @@ export const testimonials = {
   title: "Was bleibt, wenn der letzte Ton verklingt",
   previousLabel: "Vorheriges Zitat",
   nextLabel: "Nächstes Zitat",
+  /** Above the name on video testimonials ("… Andrea"); also iframe title. */
+  videoLabel: "Erfahrungsbericht von",
 } as const;
 
 /**

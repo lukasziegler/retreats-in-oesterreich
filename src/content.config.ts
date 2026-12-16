@@ -40,12 +40,25 @@ const retreats = defineCollection({
      */
     testimonials: z
       .array(
-        z.object({
-          quote: z.string(),
-          name: z.string().optional(),
-          /** When, as shown, e.g. "Mai 2025". */
-          date: z.string().optional(),
-        }),
+        z
+          .object({
+            /** Optional for video testimonials. */
+            quote: z.string().optional(),
+            /**
+             * YouTube video ID (e.g. of a Short): shown as a portrait video
+             * card, embedded via youtube-nocookie.com.
+             */
+            video: z
+              .string()
+              .regex(/^[\w-]{11}$/, "YouTube video ID, e.g. 79ni13J7YeE")
+              .optional(),
+            name: z.string().optional(),
+            /** When, as shown, e.g. "Mai 2025". */
+            date: z.string().optional(),
+          })
+          .refine((t) => t.quote || t.video, {
+            message: "A testimonial needs a quote or a video",
+          }),
       )
       .default([]),
     /**
